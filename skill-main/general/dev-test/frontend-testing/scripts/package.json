@@ -1,0 +1,14 @@
+{
+  "name": "frontend-testing-scripts",
+  "version": "1.0.0",
+  "description": "Frontend Testing Skill 辅助脚本工具集",
+  "scripts": {
+    "analyze": "node analyze-component.js",
+    "generate": "node generate-test-template.js",
+    "validate": "node validate-test.js",
+    "benchmark": "node run-benchmark.js",
+    "fix": "node fix-test.js"
+  },
+  "keywords": ["testing", "react", "vue", "angular", "jest", "vitest", "playwright"],
+  "license": "MIT"
+}

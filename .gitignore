@@ -1,0 +1,131 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.log
+*.tmp
+.env
+.env.local
+
+# Scripts (临时脚本)
+push-to-github.js
+update-readme.js
+
+# ===== 敏感信息防护 =====
+
+# 环境变量：忽略所有 .env 变体（含 DEEPSEEK_API_KEY 等），保留示例模板
+.env.*
+!.env.example
+!.env.sample
+
+# 密钥与证书
+*.pem
+*.key
+*.crt
+*.cer
+*.der
+*.p12
+*.pfx
+*.jks
+*.asc
+*.ppk
+
+# SSH 私钥
+id_rsa
+id_ed25519
+id_ecdsa
+*.ssh_key
+.ssh/
+
+# 凭据 / 令牌配置文件
+.netrc
+.npmrc
+.yarnrc
+credentials
+credentials.json
+service-account*.json
+*.token
+*.secret
+secrets.json
+*.authinfo
+
+# 云平台凭据目录
+.aws/
+.azure/
+.gcp/
+.google/
+.firebase/
+.terraform/
+.heroku/
+
+# Shell 历史记录（可能含令牌/敏感命令）
+.bash_history
+.zsh_history
+.history
+
+# 数据库/本地数据快照（可能含业务敏感数据）
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# ===== 构建与生成数据 =====
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+
+# TypeScript / Node 编译产物与缓存
+*.tsbuildinfo
+.eslintcache
+.stylelintcache
+.vite/
+.turbo/
+.npm/
+.yarn/
+.pnpm-store/
+
+# 测试产物
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+allure-results/
+junit.xml
+
+# 工具输出/临时目录
+.firecrawl/
+.parcel-cache/
+.cache/
+temp/
+tmp/
+
+# 技能导入压缩包（派生数据，可由 skill-main 通过 skill-tool.py zip 重新生成）
+input-zip/

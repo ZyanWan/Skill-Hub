@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 96%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 210 20% 94%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 210 20% 94%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 20% 91%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 20% 93%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 20% 91%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 210 20% 88%;
+    --input: 210 20% 88%;
+    --ring: 222.2 84% 4.9%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 210 10% 10%; /* 深灰色背景 - 高级感 */
+    --foreground: 0 0% 95%; /* 浅白色文字 */
+    --card: 210 10% 13%; /* 卡片背景 - 稍亮的深灰 */
+    --card-foreground: 0 0% 95%;
+    --popover: 210 10% 13%; /* 弹出框背景 */
+    --popover-foreground: 0 0% 95%;
+    --primary: 210 15% 65%; /* 柔和的蓝灰色 - 高级感 */
+    --primary-foreground: 210 15% 15%; /* 深色文字 */
+    --secondary: 210 10% 16%; /* 次要元素背景 */
+    --secondary-foreground: 0 0% 90%;
+    --muted: 210 10% 18%; /* 静音元素背景 */
+    --muted-foreground: 210 5% 60%; /* 静音文字 */
+    --accent: 210 10% 18%; /* 强调元素 */
+    --accent-foreground: 0 0% 95%;
+    --destructive: 0 70% 55%; /* 红色警告 */
+    --destructive-foreground: 0 0% 100%;
+    --border: 210 10% 22%; /* 边框颜色 - 微妙的灰色 */
+    --input: 210 10% 20%; /* 输入框背景 */
+    --ring: 210 100% 60%; /* 聚焦环颜色 */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+.font-title {
+  font-family: 'Space Grotesk', sans-serif;
+}
